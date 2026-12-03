@@ -43,6 +43,20 @@ export function Building() {
                 <span className={p.status === 'live' ? 'status live' : 'status'}>{p.status}</span>
               </h3>
               <p>{p.blurb}</p>
+              {p.links ? (
+                <ul className="links">
+                  {p.links.map((l) => (
+                    <li key={l.url}>
+                      <a href={l.url}>
+                        {l.label}{' '}
+                        <svg className="ext" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M7 7h10v10M7 17 17 7" />
+                        </svg>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               <div className="meta">
                 <span className="stack">
                   {p.stack.map((s) => (
