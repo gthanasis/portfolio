@@ -74,12 +74,15 @@ export const products: Product[] = [
       'You only move; the gun fires itself. A 3D top-down roguelite against a horde of thousands, with online co-op for four, game modes and a worldwide leaderboard. Mac, Windows, Linux, web and phones.',
     status: 'alpha',
     url: 'https://zombie-survivors.gthanasis.com',
-    links: [{ label: 'feature requests', url: 'https://zombie-survivors.gthanasis.com/requests' }],
+    links: [
+      { label: 'feature requests', url: 'https://zombie-survivors.gthanasis.com/requests' },
+      { label: 'itch.io', url: 'https://gthanasis.itch.io/zombie-survivors' },
+    ],
     stack: ['godot', 'c++', 'node'],
     visual: {
       kind: 'shot',
       src: '/projects/zombie-survivors.webp',
-      alt: 'Zombie Survivors gameplay: a survivor firing into a horde of zombies across a city park',
+      alt: 'Zombie Survivors key art: a survivor firing a minigun into a horde of zombies at sunset',
     },
   },
   {
