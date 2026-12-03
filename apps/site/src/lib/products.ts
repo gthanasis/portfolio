@@ -82,7 +82,7 @@ export const products: Product[] = [
     visual: {
       kind: 'shot',
       src: '/projects/zombie-survivors.webp',
-      alt: 'Zombie Survivors key art: a survivor firing a minigun into a horde of zombies at sunset',
+      alt: 'Zombie Survivors title over a night crossing: one survivor in a ring of light as the horde closes in',
     },
   },
   {
