@@ -81,7 +81,7 @@ export const products: Product[] = [
     stack: ['godot', 'c++', 'node'],
     visual: {
       kind: 'shot',
-      src: '/projects/zombie-survivors.webp',
+      src: '/projects/zombie-survivors-splash.webp',
       alt: 'Zombie Survivors title over a night crossing: one survivor in a ring of light as the horde closes in',
     },
   },
