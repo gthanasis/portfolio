@@ -3,8 +3,10 @@
 export type Product = {
   name: string
   blurb: string
-  status: 'live' | 'private beta' | 'open source' | 'source available'
+  status: 'live' | 'alpha' | 'private beta' | 'open source' | 'source available'
   url?: string
+  /** More of its pages, as small links under the blurb; the card itself goes to `url`. */
+  links?: { label: string; url: string }[]
   terms?: string
   privacy?: string
   /** A few words of what it's built with, shown at the foot of its card. */
@@ -65,6 +67,23 @@ export const products: Product[] = [
     url: 'https://github.com/gthanasis/lumikey',
     stack: ['swift', 'macos'],
     visual: { kind: 'clip', src: '/projects/lumikey.mp4', label: 'Lumikey playing fire, rain and rainbow animations across a keyboard' },
+  },
+  {
+    name: 'Zombie Survivors',
+    blurb:
+      'You only move; the gun fires itself. A 3D top-down roguelite against a horde of thousands, with online co-op for four, game modes and a worldwide leaderboard. Mac, Windows, Linux, web and phones.',
+    status: 'alpha',
+    url: 'https://zombie-survivors.gthanasis.com',
+    links: [
+      { label: 'feature requests', url: 'https://zombie-survivors.gthanasis.com/requests' },
+      { label: 'itch.io', url: 'https://gthanasis.itch.io/zombie-survivors' },
+    ],
+    stack: ['godot', 'c++', 'node'],
+    visual: {
+      kind: 'shot',
+      src: '/projects/zombie-survivors.webp',
+      alt: 'Zombie Survivors key art: a survivor firing a minigun into a horde of zombies at sunset',
+    },
   },
   {
     name: 'Finch',
